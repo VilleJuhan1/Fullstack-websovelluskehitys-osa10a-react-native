@@ -15,6 +15,7 @@ export default [
           presets: ["@babel/preset-react"],
         },
       },
+      globals: pluginReactNative.environments["react-native"].globals,
     },
 
     plugins: {
@@ -36,11 +37,6 @@ export default [
 
     linterOptions: {
       reportUnusedDisableDirectives: true,
-    },
-
-    // Equivalent to env: { "react-native/react-native": true }
-    languageOptions: {
-      globals: pluginReactNative.environments["react-native"].globals,
     },
   },
 ];
